@@ -15,6 +15,7 @@ winner is written to entry.txt.
 import os
 
 CANDIDATES = [
+    "The world ends on 29 February 2100, when every calendar that forgot the century rule throws a birthday party for a day that never comes.",
     "The world ends on 19 January 2038, when the last computer "
     "clock hits 03:14 UTC, runs out of numbers, rolls back to 1901, "
     "and every lift, till and traffic light obeys 1901 rules.",
@@ -44,7 +45,7 @@ MONTHS = ("january", "february", "march", "april", "may", "june",
           "july", "august", "september", "october", "november",
           "december")
 # Date and reason as one idea: the mechanism belongs to that day.
-FIT = ("03:14", "1901", "runs out of numbers", "free trial",
+FIT = ("03:14", "1901", "runs out of numbers", "free trial", "rolls back",
        "expires", "23:59", "29 february", "every four years")
 # Concrete modern things caught in the blast.
 DETAIL = ("lift", "traffic light", "till", "continue button",
